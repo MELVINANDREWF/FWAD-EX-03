@@ -30,6 +30,9 @@ PROGRAM
 
 OUTPUT
 
+<img width="1920" height="1080" alt="Screenshot 2026-12-08 090628" src="https://github.com/user-attachments/assets/930ba0bc-ffaf-4eb8-a2a6-da6d23102d85" />
+
+
 RESULT
 
 A Django-based CRUD web application was successfully developed to perform Create, Read, Update, and Delete operations on student records using SQLite as the backend database.
